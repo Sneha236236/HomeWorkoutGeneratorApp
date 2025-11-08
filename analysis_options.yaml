@@ -1,0 +1,6 @@
+# analysis_options.yaml - minimal recommended lints
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    avoid_print: false
